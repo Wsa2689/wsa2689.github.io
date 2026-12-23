@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dots Connect: Color Dot Puzzle — RomaNewApps</title>
+  <meta name="description" content="Connect colorful dots, make squares, and enjoy 150 relaxing offline puzzle levels across 15 illustrated worlds." />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <style>
+    :root {
+      --sky-top: #2ee5c4;
+      --sky-mid: #3596ff;
+      --sky-bot: #9346f5;
+      --ink: #173a5e;
+      --muted: #52708a;
+      --lip: #d0eef0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--ink);
+      background: linear-gradient(180deg, #b9faf0 0%, #f4fdfc 55%, #ffffff 100%);
+      min-height: 100vh;
+    }
+    .hero {
+      background: linear-gradient(135deg, var(--sky-top) 0%, var(--sky-mid) 52%, var(--sky-bot) 100%);
+      color: #ffffff;
+      padding: 40px 18px 56px;
+      text-align: center;
+    }
+    .hero-inner { max-width: 880px; margin: 0 auto; }
+    .icon {
+      width: 112px; height: 112px; border-radius: 26px;
+      border: 4px solid rgba(255, 255, 255, 0.9);
+      box-shadow: 0 14px 32px rgba(15, 28, 64, 0.28);
+      margin-bottom: 16px;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(1.9rem, 4vw, 2.7rem); font-weight: 900; text-shadow: 0 3px 10px rgba(15, 28, 64, 0.2); }
+    .tagline { max-width: 600px; margin: 0 auto 24px; font-size: 1.08rem; font-weight: 600; opacity: 0.96; }
+    .cta-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
+    .btn { display: inline-block; padding: 13px 24px; border-radius: 18px; font-weight: 900; text-decoration: none; font-size: 0.98rem; transition: transform 0.12s ease; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary { background: #ffb800; color: #1a2d4c; box-shadow: 0 4px 0 #cc8a00; }
+    .btn-white { background: #ffffff; color: var(--ink); box-shadow: 0 4px 0 #c6e6eb; }
+    .wrap { max-width: 880px; margin: -28px auto 0; padding: 0 18px 60px; }
+    .banner { width: 100%; border-radius: 24px; box-shadow: 0 16px 36px rgba(23, 58, 94, 0.16); border: 4px solid #ffffff; display: block; margin-bottom: 28px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-bottom: 28px; }
+    .card { background: #ffffff; border-radius: 22px; padding: 20px; box-shadow: 0 5px 0 var(--lip), 0 10px 24px rgba(23, 58, 94, 0.06); }
+    .card h3 { margin: 0 0 6px; font-size: 1.06rem; font-weight: 900; }
+    .card p { margin: 0; color: var(--muted); font-size: 0.94rem; line-height: 1.5; }
+    footer { text-align: center; color: var(--muted); font-size: 0.9rem; font-weight: 700; padding-top: 12px; }
+    footer a { color: #1673cf; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <img class="icon" src="assets/icon.png" alt="Dots Connect App Icon" />
+      <h1>Dots Connect: Color Dot Puzzle</h1>
+      <p class="tagline">
+        Connect matching dots, close glowing squares, and unwind across 150 handcrafted offline levels &amp; bonus minigames.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.romanewapps.dotsconnectpuzzle" target="_blank" rel="noopener noreferrer">Get it on Google Play</a>
+        <a class="btn btn-white" href="index.html">All Apps</a>
+        <a class="btn btn-white" href="privacy.html">Privacy Policy</a>
+        <a class="btn btn-white" href="terms.html">Terms of Service</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <img class="banner" src="assets/feature.png" alt="Dots Connect Feature Graphic" />
+
+    <section class="grid">
+      <div class="card">
+        <h3>150 Levels &amp; 15 Worlds</h3>
+        <p>Explore Coral Cove, Glacier Ridge, Firefly Glade, Mirror Palace, Clockwork Pipes, and TNT Summit.</p>
+      </div>
+      <div class="card">
+        <h3>Squares, Rockets &amp; TNT</h3>
+        <p>Close 2×2 squares to wipe a color board-wide, or chain 5+ dots for explosive Rocket &amp; TNT combos.</p>
+      </div>
+      <div class="card">
+        <h3>Bonus Minigames &amp; Offline</h3>
+        <p>Play Multi-Stage Scavenger Hunts, 5×5 Bingo, Treasure Hunt, Piñata Party, and Card Albums 100% offline.</p>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 RomaNewApps &nbsp;•&nbsp;
+      <a href="privacy.html">Privacy Policy</a> &nbsp;•&nbsp;
+      <a href="terms.html">Terms of Service</a> &nbsp;•&nbsp;
+      <a href="app-ads.txt">app-ads.txt</a>
+    </footer>
+  </main>
+</body>
+</html>
