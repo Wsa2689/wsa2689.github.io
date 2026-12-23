@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RomaNewApps — Mobile Apps & Games</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.6; padding: 2rem 1rem; }
+    .container { max-width: 960px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 3rem; }
+    header h1 { font-size: 2.2rem; letter-spacing: -0.02em; margin-bottom: 0.5rem; }
+    header p { color: var(--muted); font-size: 1.05rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.25rem; }
+    .card {
+      background: var(--card);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 14px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.12);
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+      width: fit-content;
+    }
+    .card h2 { font-size: 1.25rem; margin-bottom: 0.5rem; }
+    .card p { color: var(--muted); font-size: 0.92rem; margin-bottom: 1.25rem; }
+    .links { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+    .btn {
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 0.5rem 0.9rem;
+      border-radius: 8px;
+      background: var(--accent);
+      color: #0f172a;
+    }
+    .btn-secondary {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+    footer {
+      text-align: center;
+      margin-top: 4rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>RomaNewApps</h1>
+      <p>Mobile games &amp; utility apps for Android and iOS.</p>
+    </header>
+
+    <div id="apps-grid" class="grid"></div>
+
+    <footer>
+      <p>Support: <a href="mailto:support@romanewapps.com">support@romanewapps.com</a></p>
+      <p style="margin-top: 0.4rem;">
+        <a href="privacy.html">Privacy Policy</a> &middot; <a href="app-ads.txt">app-ads.txt</a>
+      </p>
+    </footer>
+  </div>
+
+  <script>
+    // Add new apps here whenever you release one!
+    const apps = [
+      {
+        name: "Dots Connect: Color Dot Puzzle",
+        category: "Puzzle Game",
+        package: "com.romanewapps.dotsconnectpuzzle",
+        description: "Connect matching colored dots across challenging, relaxing puzzle boards.",
+        playStoreUrl: "https://play.google.com/store/apps/details?id=com.romanewapps.dotsconnectpuzzle",
+        privacyUrl: "privacy.html#dots-connect"
+      },
+      {
+        name: "Phone Locator",
+        category: "Utility",
+        package: "com.romanewapps.locatephonenumber2023",
+        description: "Helpful tools for locating and managing phone number details.",
+        playStoreUrl: "https://play.google.com/store/apps/details?id=com.romanewapps.locatephonenumber2023",
+        privacyUrl: "privacy.html"
+      }
+      // Example for future apps:
+      // {
+      //   name: "NEON DASH",
+      //   category: "Arcade",
+      //   package: "com.romanewapps.neondash",
+      //   description: "Fast-paced 2D cyberpunk endless runner.",
+      //   playStoreUrl: "https://play.google.com/store/apps/details?id=com.romanewapps.neondash",
+      //   privacyUrl: "privacy.html"
+      // }
+    ];
+
+    const grid = document.getElementById("apps-grid");
+    apps.forEach(app => {
+      const card = document.createElement("div");
+      card.className = "card";
+      card.innerHTML = `
+        <div>
+          <span class="tag">${app.category}</span>
+          <h2>${app.name}</h2>
+          <p>${app.description}</p>
+        </div>
+        <div class="links">
+          <a class="btn" href="${app.playStoreUrl}" target="_blank" rel="noopener">Google Play</a>
+          <a class="btn btn-secondary" href="${app.privacyUrl}">Privacy Policy</a>
+        </div>
+      `;
+      grid.appendChild(card);
+    });
+  </script>
+</body>
+</html>
