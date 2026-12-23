@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="35%" cy="25%" r="85%">
+      <stop offset="0%" stop-color="#3B1D8E"/>
+      <stop offset="55%" stop-color="#1D0E4C"/>
+      <stop offset="100%" stop-color="#0E0629"/>
+    </radialGradient>
+    <linearGradient id="gAmethyst" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D78CFF"/>
+      <stop offset="100%" stop-color="#6B21A8"/>
+    </linearGradient>
+    <linearGradient id="gRuby" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF789B"/>
+      <stop offset="100%" stop-color="#C80E3E"/>
+    </linearGradient>
+    <linearGradient id="gAmber" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFE875"/>
+      <stop offset="100%" stop-color="#D97300"/>
+    </linearGradient>
+    <linearGradient id="gCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C4FFFF"/>
+      <stop offset="100%" stop-color="#00B4EB"/>
+    </linearGradient>
+    <linearGradient id="gGold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B06208"/>
+      <stop offset="45%" stop-color="#FFF5BA"/>
+      <stop offset="100%" stop-color="#B86204"/>
+    </linearGradient>
+    <clipPath id="flaskClip">
+      <path d="M125 94v24c0 11-22 19-22 42v20c0 20 18 31 40 31s40-11 40-31v-20c0-23-22-31-22-42V94z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="256" height="256" rx="56" fill="url(#bg)"/>
+  <circle cx="128" cy="130" r="98" stroke="#FFCF5C" stroke-opacity="0.25" stroke-width="2.5" stroke-dasharray="8 6"/>
+
+  <!-- Pouring stream -->
+  <path d="M108 70 C130 72 139 90 142 126" stroke="#3BF5FF" stroke-width="11" stroke-linecap="round"/>
+  <path d="M111 72 C129 75 137 91 139 122" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" opacity="0.85"/>
+
+  <!-- Main upright flask -->
+  <path d="M123 90h40v28c0 12 24 20 24 44v21c0 22-20 35-44 35s-44-13-44-35v-21c0-24 24-32 24-44V90z" fill="#1C0E45" stroke="#110628" stroke-width="8" stroke-linejoin="round"/>
+  <g clip-path="url(#flaskClip)">
+    <rect x="95" y="182" width="96" height="36" fill="url(#gAmethyst)"/>
+    <rect x="95" y="160" width="96" height="23" fill="url(#gRuby)"/>
+    <rect x="95" y="139" width="96" height="22" fill="url(#gAmber)"/>
+    <rect x="95" y="119" width="96" height="21" fill="url(#gCyan)"/>
+    <ellipse cx="143" cy="120" rx="31" ry="4.5" fill="#FFFFFF" opacity="0.78"/>
+  </g>
+  <path d="M123 90h40v28c0 12 24 20 24 44v21c0 22-20 35-44 35s-44-13-44-35v-21c0-24 24-32 24-44V90z" stroke="#C8F0FF" stroke-width="3.5"/>
+
+  <!-- Gold collar & gem -->
+  <rect x="117" y="105" width="52" height="12" rx="6" fill="url(#gGold)" stroke="#110628" stroke-width="3"/>
+  <polygon points="143,101 150,111 143,121 136,111" fill="#FF5CC8" stroke="#FFF2A8" stroke-width="1.8"/>
+  <rect x="115" y="83" width="56" height="11" rx="5.5" fill="#E6F8FF" stroke="#110628" stroke-width="3"/>
+
+  <!-- Tilted pouring flask -->
+  <g transform="translate(76, 82) rotate(62)">
+    <path d="M-13-42h26v21c0 9 18 14 18 31v14c0 15-13 24-31 24s-31-9-31-24V10c0-17 18-22 18-31v-21z" fill="#1C0E45" stroke="#110628" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M-26 7h52v18c0 12-11 20-26 20s-26-8-26-20V7z" fill="url(#gCyan)"/>
+    <path d="M-13-42h26v21c0 9 18 14 18 31v14c0 15-13 24-31 24s-31-9-31-24V10c0-17 18-22 18-31v-21z" stroke="#C8F0FF" stroke-width="2.8"/>
+    <rect x="-17" y="-29" width="34" height="9" rx="4.5" fill="url(#gGold)" stroke="#110628" stroke-width="2.8"/>
+    <rect x="-19" y="-47" width="38" height="9" rx="4.5" fill="#E6F8FF" stroke="#110628" stroke-width="2.8"/>
+  </g>
+
+  <!-- Sparkles -->
+  <path d="M202 52 L206 64 L218 68 L206 72 L202 84 L198 72 L186 68 L198 64 Z" fill="#FFF2A8"/>
+  <path d="M54 164 L57 173 L66 176 L57 179 L54 188 L51 179 L42 176 L51 173 Z" fill="#70FAFF"/>
+  <circle cx="196" cy="186" r="4" fill="#D78CFF" opacity="0.85"/>
+</svg>

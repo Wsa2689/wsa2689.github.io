@@ -1,153 +1,249 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>RomaNewApps — Mobile Apps &amp; Games</title>
-  <style>
-    :root {
-      --bg: #0f172a;
-      --card: #1e293b;
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --accent: #38bdf8;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-    body { background: var(--bg); color: var(--text); line-height: 1.6; padding: 2rem 1rem; }
-    .container { max-width: 960px; margin: 0 auto; }
-    header { text-align: center; margin-bottom: 3rem; }
-    header h1 { font-size: 2.2rem; letter-spacing: -0.02em; margin-bottom: 0.5rem; }
-    header p { color: var(--muted); font-size: 1.05rem; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.25rem; }
-    .card {
-      background: var(--card);
-      border: 1px solid rgba(255,255,255,0.08);
-      border-radius: 14px;
-      padding: 1.5rem;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-    .card-header { display: flex; align-items: center; gap: 0.9rem; margin-bottom: 0.75rem; }
-    .app-icon { width: 52px; height: 52px; border-radius: 12px; object-fit: cover; flex-shrink: 0; border: 1px solid rgba(255,255,255,0.12); }
-    .tag {
-      display: inline-block;
-      font-size: 0.75rem;
-      font-weight: 600;
-      color: var(--accent);
-      background: rgba(56, 189, 248, 0.12);
-      padding: 0.2rem 0.6rem;
-      border-radius: 999px;
-      margin-bottom: 0.3rem;
-      width: fit-content;
-    }
-    .card h2 { font-size: 1.2rem; line-height: 1.25; }
-    .card p { color: var(--muted); font-size: 0.92rem; margin-bottom: 1.25rem; }
-    .links { display: flex; gap: 0.65rem; flex-wrap: wrap; }
-    .btn {
-      text-decoration: none;
-      font-size: 0.85rem;
-      font-weight: 600;
-      padding: 0.5rem 0.9rem;
-      border-radius: 8px;
-      background: var(--accent);
-      color: #0f172a;
-    }
-    .btn-secondary {
-      background: transparent;
-      color: var(--text);
-      border: 1px solid rgba(255,255,255,0.2);
-    }
-    footer {
-      text-align: center;
-      margin-top: 4rem;
-      padding-top: 1.5rem;
-      border-top: 1px solid rgba(255,255,255,0.08);
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-    footer a { color: var(--accent); text-decoration: none; }
-  </style>
+  <title>RomaNewApps — Mobile Puzzle Games &amp; Android Utilities</title>
+  <meta name="description" content="Official developer hub for RomaNewApps — explore Magic Sort, Dots Connect: Color Dot Puzzle, Phone Number Locator, and Caller Country &amp; Dial Code Lookup." />
+  <meta property="og:title" content="RomaNewApps — Mobile Apps &amp; Games" />
+  <meta property="og:description" content="Explore all RomaNewApps mobile puzzle games and privacy-first Android utilities in one place." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://romaapps2001-commits.github.io/" />
+  <meta name="theme-color" content="#070b14" />
+  <link rel="icon" type="image/svg+xml" href="assets/studio-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="container">
-    <header>
-      <h1>RomaNewApps</h1>
-      <p>Mobile games &amp; utility apps for Android and iOS.</p>
-    </header>
-
-    <div id="apps-grid" class="grid"></div>
-
-    <footer>
-      <p>Support: <a href="mailto:support@romanewapps.com">support@romanewapps.com</a></p>
-      <p style="margin-top: 0.4rem;">
-        <a href="privacy.html">Privacy Policy</a> &middot;
-        <a href="terms.html">Terms of Service</a> &middot;
-        <a href="app-ads.txt">app-ads.txt</a>
-      </p>
-    </footer>
+  <div class="ambient-bg" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
   </div>
 
-  <script>
-    // Add new apps here whenever you release one!
-    const apps = [
-      {
-        name: "Dots Connect: Color Dot Puzzle",
-        category: "Puzzle Game",
-        package: "com.romanewapps.dotsconnectpuzzle",
-        icon: "assets/icon.png",
-        description: "Connect colorful dots, make squares, and enjoy 150 relaxing offline puzzle levels across 15 illustrated worlds.",
-        playStoreUrl: "https://play.google.com/store/apps/details?id=com.romanewapps.dotsconnectpuzzle",
-        privacyUrl: "privacy.html",
-        termsUrl: "terms.html",
-        landingUrl: "dots-connect.html"
-      },
-      {
-        name: "Phone Locator",
-        category: "Utility",
-        package: "com.romanewapps.locatephonenumber2023",
-        description: "Helpful tools for locating and managing phone number details.",
-        playStoreUrl: "https://play.google.com/store/apps/details?id=com.romanewapps.locatephonenumber2023",
-        privacyUrl: "privacy.html"
-      }
-      // Example for future apps:
-      // {
-      //   name: "NEON DASH",
-      //   category: "Arcade",
-      //   package: "com.romanewapps.neondash",
-      //   description: "Fast-paced 2D cyberpunk endless runner.",
-      //   playStoreUrl: "https://play.google.com/store/apps/details?id=com.romanewapps.neondash",
-      //   privacyUrl: "privacy.html"
-      // }
-    ];
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="assets/studio-logo.svg" alt="RomaNewApps logo" width="38" height="38" />
+        <span class="brand-text">
+          <span class="brand-name">RomaNewApps</span>
+          <span class="brand-sub">Apps &amp; Games Studio</span>
+        </span>
+      </a>
 
-    const grid = document.getElementById("apps-grid");
-    apps.forEach(app => {
-      const card = document.createElement("div");
-      card.className = "card";
-      const iconHtml = app.icon ? `<img class="app-icon" src="${app.icon}" alt="${app.name} icon" />` : "";
-      const termsHtml = app.termsUrl ? `<a class="btn btn-secondary" href="${app.termsUrl}">Terms</a>` : "";
-      const landingHtml = app.landingUrl ? `<a class="btn btn-secondary" href="${app.landingUrl}">Learn More</a>` : "";
-      card.innerHTML = `
-        <div>
-          <div class="card-header">
-            ${iconHtml}
-            <div>
-              <span class="tag">${app.category}</span>
-              <h2>${app.name}</h2>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#apps">Apps</a>
+        <a href="#standards">About</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="#support">Support</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Switch color theme" title="Switch light / dark theme">
+          <span class="theme-icon" aria-hidden="true">☀️</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="eyebrow">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          Official Developer Hub · Android &amp; iOS
+        </div>
+
+        <h1>
+          Playful Puzzle Games &amp;
+          <span class="gradient-text">Privacy-First Utilities</span>
+        </h1>
+
+        <p class="hero-lead">
+          Welcome to <strong>RomaNewApps</strong> — the central home for our handcrafted offline puzzle games and fast, bilingual Android utilities. Browse every app, open its official website, or jump straight to Google Play.
+        </p>
+
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#apps">
+            Explore All Apps
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="mailto:roma.apps2001@gmail.com">
+            Contact Support
+          </a>
+        </div>
+
+        <div class="stats-bar" aria-label="Studio highlights">
+          <div class="stat">
+            <strong id="statTotalApps">4</strong>
+            <span>Published Apps</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat">
+            <strong>2</strong>
+            <span>Puzzle Games</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat">
+            <strong>2</strong>
+            <span>Dial Code Utilities</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat">
+            <strong>100%</strong>
+            <span>Privacy-First</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Apps Catalog -->
+    <section id="apps" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">App Directory</span>
+            <h2>All RomaNewApps Releases</h2>
+            <p>Each app has its own dedicated website, privacy policy, and store listing.</p>
+          </div>
+
+          <div class="controls">
+            <div class="filter-pills" role="tablist" aria-label="Filter apps by category">
+              <button class="filter-pill active" type="button" role="tab" aria-selected="true" data-filter="all">
+                All <span class="pill-count" id="countAll">4</span>
+              </button>
+              <button class="filter-pill" type="button" role="tab" aria-selected="false" data-filter="game">
+                Puzzle Games <span class="pill-count" id="countGame">2</span>
+              </button>
+              <button class="filter-pill" type="button" role="tab" aria-selected="false" data-filter="utility">
+                Utilities <span class="pill-count" id="countUtility">2</span>
+              </button>
+            </div>
+
+            <label class="search-wrap">
+              <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input id="appSearch" type="search" placeholder="Search apps or package…" aria-label="Search RomaNewApps apps" />
+            </label>
+          </div>
+        </div>
+
+        <div id="appsGrid" class="apps-grid" aria-live="polite"></div>
+        <div id="emptyState" class="empty-state" hidden>
+          <p>No apps match your filter. Try clearing the search or choosing <strong>All</strong>.</p>
+          <button id="resetFilterBtn" class="btn btn-ghost" type="button">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Standards / About -->
+    <section id="standards" class="section">
+      <div class="container">
+        <div class="section-head compact">
+          <div>
+            <span class="section-kicker">Why RomaNewApps</span>
+            <h2>Built with Craft &amp; Clear Privacy Boundaries</h2>
+            <p>Whether you're unwinding with a color puzzle or checking an international dialing code, our apps keep things fast, respectful, and transparent.</p>
+          </div>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">🔒</div>
+            <h3>On-Device Privacy First</h3>
+            <p>Game progress, preferences, and utility blocklists stay locally on your device. Our dial-code utilities identify countries strictly from phone prefixes—never GPS tracking.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">⚡</div>
+            <h3>Smooth &amp; Offline-Ready</h3>
+            <p>Crafted for crisp 60/120 FPS gameplay, tactile animations, Material 3 styling, and reliable offline support across modern Android and iOS devices.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">✅</div>
+            <h3>Transparent Policies &amp; Ads</h3>
+            <p>Verified publisher authorization via <a href="app-ads.txt">app-ads.txt</a>, clear UMP consent controls, and dedicated privacy policies and support pages for every app.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Support Banner -->
+    <section id="support" class="section">
+      <div class="container">
+        <div class="support-banner">
+          <div class="support-copy">
+            <span class="section-kicker">Developer Support</span>
+            <h2>Need Help or Have Feedback?</h2>
+            <p>
+              Questions about an app, feature suggestions, purchase support, or privacy inquiries? Reach our team directly—please include the app name and your device model so we can help quickly.
+            </p>
+          </div>
+          <div class="support-actions">
+            <a class="btn btn-primary" href="mailto:roma.apps2001@gmail.com">
+              Email roma.apps2001@gmail.com
+            </a>
+            <div class="support-sublinks">
+              <a href="privacy.html">Universal Privacy Policy</a>
+              <span aria-hidden="true">·</span>
+              <a href="terms.html">Terms of Service</a>
+              <span aria-hidden="true">·</span>
+              <a href="app-ads.txt">app-ads.txt</a>
             </div>
           </div>
-          <p>${app.description}</p>
         </div>
-        <div class="links">
-          <a class="btn" href="${app.playStoreUrl}" target="_blank" rel="noopener">Google Play</a>
-          ${landingHtml}
-          <a class="btn btn-secondary" href="${app.privacyUrl}">Privacy Policy</a>
-          ${termsHtml}
-        </div>
-      `;
-      grid.appendChild(card);
-    });
-  </script>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">
+          <img class="brand-logo" src="assets/studio-logo.svg" alt="RomaNewApps logo" width="34" height="34" />
+          <span class="brand-text">
+            <span class="brand-name">RomaNewApps</span>
+            <span class="brand-sub">Mobile Games &amp; Utilities</span>
+          </span>
+        </a>
+        <p class="footer-desc">
+          Independent mobile studio building relaxing puzzle games and fast, privacy-first Android utilities.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Our Apps</h4>
+        <ul>
+          <li><a href="https://magicsortpuzzle.roma-apps2001.workers.dev/" target="_blank" rel="noopener noreferrer">Magic Sort Puzzle</a></li>
+          <li><a href="https://dotsconnectpuzzle.roma-apps2001.workers.dev/" target="_blank" rel="noopener noreferrer">Dots Connect: Color Dot Puzzle</a></li>
+          <li><a href="https://locatephonenumber2023.roma-apps2001.workers.dev/" target="_blank" rel="noopener noreferrer">Phone Number Locator</a></li>
+          <li><a href="https://locatephonenumber2017.roma-apps2001.workers.dev/" target="_blank" rel="noopener noreferrer">Caller Country &amp; Dial Code Lookup</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Legal &amp; Verification</h4>
+        <ul>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Service</a></li>
+          <li><a href="app-ads.txt">app-ads.txt</a></li>
+          <li><a href="mailto:roma.apps2001@gmail.com">roma.apps2001@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>&copy; 2026 RomaNewApps. All rights reserved.</span>
+      <span>Hosted on <a href="https://romaapps2001-commits.github.io/">romaapps2001-commits.github.io</a></span>
+    </div>
+  </footer>
+
+  <script src="apps.js"></script>
 </body>
 </html>

@@ -1,54 +1,117 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Terms of Service — Dots Connect: Color Dot Puzzle | RomaNewApps</title>
-  <link rel="icon" type="image/png" href="assets/icon.png" />
-  <style>
-    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: #173a5e; background: linear-gradient(180deg, #7ef2e2 0%, #c8fbf4 38%, #f4fdfc 100%); line-height: 1.65; min-height: 100vh; }
-    .wrap { max-width: 820px; margin: 0 auto; padding: 28px 18px 64px; }
-    .nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
-    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: #173a5e; font-weight: 900; font-size: 1.15rem; }
-    .brand img { width: 44px; height: 44px; border-radius: 12px; }
-    .pill { display: inline-block; padding: 8px 16px; border-radius: 999px; background: #fff; color: #173a5e; text-decoration: none; font-weight: 800; font-size: 0.9rem; box-shadow: 0 3px 0 #d0eef0; }
-    .pill.active { background: #269bff; color: #fff; box-shadow: 0 3px 0 #176ec4; }
-    .card { background: #fff; border-radius: 26px; padding: 32px 28px; box-shadow: 0 6px 0 #d0eef0, 0 18px 36px rgba(23,58,94,0.08); }
-    h1 { margin: 0 0 8px; font-weight: 900; }
-    h2 { margin: 24px 0 8px; font-size: 1.15rem; color: #13507a; }
-    p { color: #2c4a63; }
-    footer { text-align: center; color: #52708a; font-size: 0.88rem; margin-top: 28px; font-weight: 600; }
-    a { color: #1673cf; font-weight: 700; }
-  </style>
+  <title>Terms of Service — RomaNewApps</title>
+  <meta name="description" content="Universal Terms of Service for RomaNewApps mobile games and Android utilities." />
+  <meta name="theme-color" content="#070b14" />
+  <link rel="icon" type="image/svg+xml" href="assets/studio-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="wrap">
-    <nav class="nav">
-      <a class="brand" href="index.html">
-        <img src="assets/icon.png" alt="Dots Connect Icon" />
-        <span>Dots Connect: Color Dot Puzzle</span>
-      </a>
-      <div>
-        <a class="pill" href="index.html">All Apps</a>
-        <a class="pill" href="privacy.html">Privacy Policy</a>
-        <a class="pill active" href="terms.html">Terms</a>
-      </div>
-    </nav>
-    <main class="card">
-      <h1>Terms of Service</h1>
-      <p><strong>Effective Date:</strong> December 15, 2026 &nbsp;•&nbsp; <strong>Developer:</strong> RomaNewApps</p>
-      <h2>1. Acceptance of Terms</h2>
-      <p>By downloading or playing <strong>Dots Connect: Color Dot Puzzle</strong> (<code>com.romanewapps.dotsconnectpuzzle</code>), you agree to these Terms of Service and our <a href="privacy.html">Privacy Policy</a>.</p>
-      <h2>2. License</h2>
-      <p>RomaNewApps grants you a personal, non-exclusive, non-transferable, revocable license to use the game on your mobile device for non-commercial entertainment.</p>
-      <h2>3. Virtual Items &amp; In-App Purchases</h2>
-      <p>Virtual Gold, Boosters, Battle Pass Premium, and Remove Ads Forever have no real-world monetary value and cannot be exchanged for cash. Billing and refunds are handled exclusively under Google Play or Apple App Store policies.</p>
-      <h2>4. Disclaimer</h2>
-      <p>The game is provided "as is" without warranties of any kind. Local save data resides on your device and may be lost if you clear app data or uninstall the game.</p>
-      <h2>5. Contact</h2>
-      <p>Questions? Contact <a href="mailto:support@romanewapps.com">support@romanewapps.com</a>.</p>
-    </main>
-    <footer>&copy; 2026 RomaNewApps &nbsp;•&nbsp; <a href="privacy.html">Privacy Policy</a> &nbsp;•&nbsp; <a href="app-ads.txt">app-ads.txt</a></footer>
+  <div class="ambient-bg" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
   </div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="assets/studio-logo.svg" alt="RomaNewApps logo" width="38" height="38" />
+        <span class="brand-text">
+          <span class="brand-name">RomaNewApps</span>
+          <span class="brand-sub">Apps &amp; Games Studio</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html#apps">All Apps</a>
+        <a href="privacy.html">Privacy</a>
+        <a class="active" href="terms.html">Terms</a>
+        <a href="index.html#support">Support</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Switch color theme" title="Switch light / dark theme">
+          <span class="theme-icon" aria-hidden="true">☀️</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="legal-wrap">
+    <article class="legal-card">
+      <h1>Terms of Service</h1>
+      <div class="legal-meta">
+        Effective Date: December 23, 2026 &nbsp;·&nbsp; Developer: RomaNewApps &nbsp;·&nbsp; Contact: <a href="mailto:roma.apps2001@gmail.com">roma.apps2001@gmail.com</a>
+      </div>
+
+      <h2>1. Acceptance of Terms</h2>
+      <p>
+        By downloading, installing, or using any mobile application or website published by <strong>RomaNewApps</strong>—including Magic Sort, Dots Connect: Color Dot Puzzle, Phone Number Locator, and Caller Country &amp; Dial Code Lookup—you agree to these Terms of Service and our <a href="privacy.html">Privacy Policy</a>.
+      </p>
+
+      <h2>2. App-Specific Terms</h2>
+      <div class="app-policy-list">
+        <a class="app-policy-item" href="https://magicsortpuzzle.roma-apps2001.workers.dev/terms.html" target="_blank" rel="noopener noreferrer">
+          <strong>Magic Sort Puzzle</strong>
+          <span>View dedicated terms</span>
+        </a>
+        <a class="app-policy-item" href="https://dotsconnectpuzzle.roma-apps2001.workers.dev/terms" target="_blank" rel="noopener noreferrer">
+          <strong>Dots Connect: Color Dot Puzzle</strong>
+          <span>View dedicated terms</span>
+        </a>
+        <a class="app-policy-item" href="https://locatephonenumber2023.roma-apps2001.workers.dev/terms" target="_blank" rel="noopener noreferrer">
+          <strong>Phone Number Locator</strong>
+          <span>View dedicated terms</span>
+        </a>
+        <a class="app-policy-item" href="https://locatephonenumber2017.roma-apps2001.workers.dev/terms" target="_blank" rel="noopener noreferrer">
+          <strong>Caller Country &amp; Dial Code Lookup</strong>
+          <span>View dedicated terms</span>
+        </a>
+      </div>
+
+      <h2>3. License &amp; Acceptable Use</h2>
+      <p>
+        RomaNewApps grants you a personal, non-exclusive, non-transferable, revocable license to use our applications for lawful, non-commercial personal use. You may not reverse engineer, redistribute, or abuse our apps or services.
+      </p>
+
+      <h2>4. Virtual Items &amp; In-App Purchases</h2>
+      <p>
+        Virtual items, boosters, currency, or ad-removal upgrades offered inside our games have no real-world monetary value and cannot be exchanged for cash. All billing, subscriptions, and refund requests are handled exclusively under Google Play or Apple App Store policies.
+      </p>
+
+      <h2>5. Utility Reference Disclaimer</h2>
+      <p>
+        Country-code and caller-country lookup apps provide informational reference data derived solely from international dialing prefixes and country reference coordinates. They do not provide real-time physical GPS tracking or emergency location services.
+      </p>
+
+      <h2>6. Disclaimer of Warranties</h2>
+      <p>
+        Our apps and websites are provided "as is" without warranties of any kind. Local save data resides on your device and may be lost if you clear app data or uninstall the application.
+      </p>
+
+      <h2>7. Contact</h2>
+      <p>
+        Questions regarding these Terms? Contact us at <a href="mailto:roma.apps2001@gmail.com">roma.apps2001@gmail.com</a>.
+      </p>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-bottom" style="border-top: none; padding-top: 0;">
+      <span>&copy; 2026 RomaNewApps. All rights reserved.</span>
+      <span>
+        <a href="index.html">Home</a> ·
+        <a href="privacy.html">Privacy Policy</a> ·
+        <a href="terms.html">Terms of Service</a> ·
+        <a href="app-ads.txt">app-ads.txt</a>
+      </span>
+    </div>
+  </footer>
+
+  <script src="apps.js"></script>
 </body>
 </html>
