@@ -16,11 +16,11 @@ const APPS = [
       "Boosters & Cauldron",
       "Playable Offline"
     ],
-    websiteUrl: "https://magicsortpuzzle.roma-apps2001.workers.dev/",
+    websiteUrl: "magicsortpuzzle/",
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.romanewapps.magicsortpuzzle",
-    privacyUrl: "https://magicsortpuzzle.roma-apps2001.workers.dev/privacy.html",
-    termsUrl: "https://magicsortpuzzle.roma-apps2001.workers.dev/terms.html",
-    supportUrl: "https://magicsortpuzzle.roma-apps2001.workers.dev/support.html",
+    privacyUrl: "magicsortpuzzle/privacy.html",
+    termsUrl: "magicsortpuzzle/terms.html",
+    supportUrl: "magicsortpuzzle/support.html",
     theme: {
       accent: "#a855f7",
       accent2: "#22d3ee",
@@ -45,10 +45,10 @@ const APPS = [
       "Bonus Minigames",
       "100% Offline"
     ],
-    websiteUrl: "https://dotsconnectpuzzle.roma-apps2001.workers.dev/",
+    websiteUrl: "dotsconnectpuzzle/",
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.romanewapps.dotsconnectpuzzle",
-    privacyUrl: "https://dotsconnectpuzzle.roma-apps2001.workers.dev/privacy",
-    termsUrl: "https://dotsconnectpuzzle.roma-apps2001.workers.dev/terms",
+    privacyUrl: "dotsconnectpuzzle/privacy.html",
+    termsUrl: "dotsconnectpuzzle/terms.html",
     theme: {
       accent: "#14b8a6",
       accent2: "#3b82f6",
@@ -74,11 +74,11 @@ const APPS = [
       "Private Local Blocklist",
       "EN & AR Bilingual"
     ],
-    websiteUrl: "https://locatephonenumber2023.roma-apps2001.workers.dev/",
+    websiteUrl: "locatephonenumber2023/",
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.romanewapps.locatephonenumber2023",
-    privacyUrl: "https://locatephonenumber2023.roma-apps2001.workers.dev/privacy",
-    termsUrl: "https://locatephonenumber2023.roma-apps2001.workers.dev/terms",
-    supportUrl: "https://locatephonenumber2023.roma-apps2001.workers.dev/support",
+    privacyUrl: "locatephonenumber2023/privacy.html",
+    termsUrl: "locatephonenumber2023/terms.html",
+    supportUrl: "locatephonenumber2023/support.html",
     theme: {
       accent: "#ef4444",
       accent2: "#f97316",
@@ -104,10 +104,10 @@ const APPS = [
       "On-Device Privacy",
       "EN & AR Support"
     ],
-    websiteUrl: "https://locatephonenumber2017.roma-apps2001.workers.dev/",
+    websiteUrl: "locatephonenumber2017/",
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.romanewapps.locatephonenumber2017",
-    privacyUrl: "https://locatephonenumber2017.roma-apps2001.workers.dev/privacy-policy",
-    termsUrl: "https://locatephonenumber2017.roma-apps2001.workers.dev/terms",
+    privacyUrl: "locatephonenumber2017/privacy-policy.html",
+    termsUrl: "locatephonenumber2017/terms.html",
     theme: {
       accent: "#06b6d4",
       accent2: "#2563eb",
@@ -199,19 +199,13 @@ const APPS = [
 
     const sublinks = [];
     if (app.privacyUrl) {
-      sublinks.push(
-        `<a href="${app.privacyUrl}" target="_blank" rel="noopener noreferrer">Privacy Policy</a>`
-      );
+      sublinks.push(`<a href="${app.privacyUrl}">Privacy Policy</a>`);
     }
     if (app.termsUrl) {
-      sublinks.push(
-        `<a href="${app.termsUrl}" target="_blank" rel="noopener noreferrer">Terms of Service</a>`
-      );
+      sublinks.push(`<a href="${app.termsUrl}">Terms of Service</a>`);
     }
     if (app.supportUrl) {
-      sublinks.push(
-        `<a href="${app.supportUrl}" target="_blank" rel="noopener noreferrer">Support &amp; FAQ</a>`
-      );
+      sublinks.push(`<a href="${app.supportUrl}">Support &amp; FAQ</a>`);
     }
 
     card.innerHTML = `
@@ -236,8 +230,8 @@ const APPS = [
 
       <div>
         <div class="app-actions">
-          <a class="app-btn-site" href="${app.websiteUrl}" target="_blank" rel="noopener noreferrer">
-            Visit App Website ${externalSvg}
+          <a class="app-btn-site" href="${app.websiteUrl}">
+            Open App Page ${externalSvg}
           </a>
           <a class="app-btn-store" href="${app.playStoreUrl}" target="_blank" rel="noopener noreferrer">
             ${playSvg} Google Play

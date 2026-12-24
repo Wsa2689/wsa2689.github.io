@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Phone Number Locator — Country Codes, Region Map &amp; Local Blocklist</title>
+  <meta name="description" content="Identify international country dialing codes, view country reference regions on Google Maps, and manage a private local blocklist on Android." />
+  <meta property="og:title" content="Phone Number Locator" />
+  <meta property="og:description" content="Identify country codes, map regions, and organize blocked numbers on Android." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/icon.png" />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/icon.png" alt="Phone Number Locator icon" />
+        <span data-lang="en">Phone Number Locator</span>
+        <span data-lang="ar">معرفة موقع رقم الهاتف</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../index.html">
+          <span data-lang="en">← All Apps</span>
+          <span data-lang="ar">كل التطبيقات</span>
+        </a>
+        <a class="active" href="index.html">
+          <span data-lang="en">Home</span>
+          <span data-lang="ar">الرئيسية</span>
+        </a>
+        <a href="#codes">
+          <span data-lang="en">Country Codes</span>
+          <span data-lang="ar">أكواد الدول</span>
+        </a>
+        <a href="privacy.html">
+          <span data-lang="en">Privacy Policy</span>
+          <span data-lang="ar">سياسة الخصوصية</span>
+        </a>
+        <a href="terms.html">
+          <span data-lang="en">Terms</span>
+          <span data-lang="ar">الشروط</span>
+        </a>
+        <a href="support.html">
+          <span data-lang="en">Support</span>
+          <span data-lang="ar">الدعم</span>
+        </a>
+      </nav>
+
+      <div class="nav-controls">
+        <button id="langToggle" class="chip-btn" type="button">العربية</button>
+        <button id="themeToggle" class="chip-btn" type="button" aria-label="Toggle theme">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">
+            <span data-lang="en">Android 16 Ready • Material 3 • Privacy-First</span>
+            <span data-lang="ar">يدعم Android 16 • تصميم Material 3 • خصوصية كاملة</span>
+          </span>
+
+          <h1 data-lang="en">Identify country codes, map regions &amp; organize blocked numbers.</h1>
+          <h1 data-lang="ar">تعرّف على أكواد الدول واعرض المنطقة على الخريطة ونظّم الأرقام المحظورة.</h1>
+
+          <p class="lead" data-lang="en">
+            A fast, bilingual Android utility that detects countries directly from international dialing prefixes, pins country reference regions on Google Maps, and keeps your personal blocklist strictly on your device.
+          </p>
+          <p class="lead" data-lang="ar">
+            تطبيق أندرويد سريع ومجاني يتعرف على الدولة مباشرة من كود الاتصال الدولي، ويعرض المنطقة المرجعية للدولة على خرائط جوجل، ويحفظ قائمتك للأرقام المحظورة محلياً على جهازك فقط.
+          </p>
+
+          <div class="cta-row">
+            <a
+              class="btn btn-primary"
+              href="https://play.google.com/store/apps/details?id=com.romanewapps.locatephonenumber2023"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span data-lang="en">Get it on Google Play</span>
+              <span data-lang="ar">حمّل التطبيق من Google Play</span>
+            </a>
+            <a class="btn btn-secondary" href="#codes">
+              <span data-lang="en">Browse Dialing Codes</span>
+              <span data-lang="ar">تصفح أكواد الدول</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Live Interactive Prefix Demo -->
+        <div class="card demo-card">
+          <h2 data-lang="en">Try Prefix Detection</h2>
+          <h2 data-lang="ar">جرّب اكتشاف كود الدولة</h2>
+          <p class="demo-sub" data-lang="en">
+            Supports +XX, 00XX, and Arabic numerals — just like inside the Android app.
+          </p>
+          <p class="demo-sub" data-lang="ar">
+            يدعم الأرقام الدولية بصيغة ‎+XX أو 00XX وكذلك الأرقام العربية تماماً كما في التطبيق.
+          </p>
+
+          <input
+            id="demoInput"
+            class="demo-input"
+            type="tel"
+            inputmode="tel"
+            placeholder="+20 100 123 4567"
+            aria-label="Phone number prefix demo"
+          />
+
+          <div id="demoResult" class="demo-result" aria-live="polite"></div>
+
+          <div class="demo-chips">
+            <button type="button" class="demo-chip" data-sample="+20 100 123 4567">🇪🇬 +20</button>
+            <button type="button" class="demo-chip" data-sample="+966 50 123 4567">🇸🇦 +966</button>
+            <button type="button" class="demo-chip" data-sample="+971 50 123 4567">🇦🇪 +971</button>
+            <button type="button" class="demo-chip" data-sample="00212 612345678">🇲🇦 +212</button>
+            <button type="button" class="demo-chip" data-sample="+974 5512 3456">🇶🇦 +974</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-lang="en">Everything you need in one clean app</h2>
+          <h2 data-lang="ar">كل الأدوات التي تحتاجها في تطبيق واحد أنيق</h2>
+          <p data-lang="en">Designed for clarity, speed, and full Light &amp; Dark Mode support.</p>
+          <p data-lang="ar">مصمم للسرعة والوضوح مع دعم كامل للوضع الفاتح والوضع الداكن.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="card feature-card">
+            <div class="feature-icon icon-crimson">🔎</div>
+            <h3 data-lang="en">Instant Prefix Lookup</h3>
+            <h3 data-lang="ar">فحص فوري لرقم الهاتف</h3>
+            <p data-lang="en">Automatically detects the country, ISO code, capital, and clean international format as you type.</p>
+            <p data-lang="ar">يكتشف الدولة ورمز ISO والعاصمة وتنسيق الرقم الدولي تلقائياً أثناء الكتابة.</p>
+          </article>
+
+          <article class="card feature-card">
+            <div class="feature-icon icon-steel">🗺️</div>
+            <h3 data-lang="en">Interactive Region Map</h3>
+            <h3 data-lang="ar">خريطة المنطقة المرجعية</h3>
+            <p data-lang="en">Explore the country's reference region on Google Maps with smooth zoom, coordinates, and quick sharing.</p>
+            <p data-lang="ar">اعرض المنطقة المرجعية للدولة على خرائط جوجل مع تكبير سلس وإحداثيات ومشاركة سريعة.</p>
+          </article>
+
+          <article class="card feature-card">
+            <div class="feature-icon icon-crimson">🚫</div>
+            <h3 data-lang="en">Private Local Blocklist</h3>
+            <h3 data-lang="ar">قائمة حظر محلية آمنة</h3>
+            <p data-lang="en">Save unwanted numbers with optional notes directly on your device—with duplicate protection and Undo.</p>
+            <p data-lang="ar">احفظ الأرقام المزعجة مع ملاحظاتك على جهازك فقط مع منع التكرار وخيار التراجع الفوري.</p>
+          </article>
+
+          <article class="card feature-card">
+            <div class="feature-icon icon-teal">🌐</div>
+            <h3 data-lang="en">Searchable Country Codes</h3>
+            <h3 data-lang="ar">دليل شامل لأكواد الدول</h3>
+            <p data-lang="en">Filter 22 Arab countries by English or Arabic name, capital, or dialing prefix and copy with a single tap.</p>
+            <p data-lang="ar">ابحث في 22 دولة عربية بالاسم أو العاصمة أو الكود وانسخ الرمز الدولي بضغطة واحدة.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Country Codes Directory -->
+    <section id="codes" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-lang="en">Country Dialing Codes</h2>
+          <h2 data-lang="ar">أكواد الاتصال الدولية</h2>
+          <p data-lang="en">Click any country card to copy its dialing code.</p>
+          <p data-lang="ar">اضغط على أي دولة لنسخ كود الاتصال الخاص بها فوراً.</p>
+        </div>
+
+        <input
+          id="codeSearch"
+          class="search-input"
+          type="search"
+          placeholder="Search by country, capital, or dial code…"
+          aria-label="Search country dialing codes"
+        />
+
+        <div id="codesGrid" class="codes-grid"></div>
+      </div>
+    </section>
+
+    <!-- Privacy Transparency Banner -->
+    <section class="section">
+      <div class="container">
+        <div class="card">
+          <h2 style="margin-top:0;" data-lang="en">Built with clear privacy boundaries</h2>
+          <h2 style="margin-top:0;" data-lang="ar">خصوصية واضحة وشفافية كاملة</h2>
+          <p style="color:var(--text-muted);" data-lang="en">
+            Phone Number Locator identifies countries and reference regions strictly from international dialing codes. It does <strong>not</strong> track real-time physical GPS locations, does <strong>not</strong> run in the background, and never uploads your contacts or blocklist to external servers.
+          </p>
+          <p style="color:var(--text-muted);" data-lang="ar">
+            يعتمد التطبيق على رموز الاتصال الدولية فقط لتحديد الدولة والمنطقة المرجعية. التطبيق <strong>لا يتتبع</strong> الموقع الجغرافي المباشر للمستخدمين، و<strong>لا يعمل</strong> في الخلفية، ولا يرفع جهات اتصالك أو قائمة الحظر إلى أي خادم خارجي.
+          </p>
+          <div class="cta-row" style="margin-top:16px;">
+            <a class="btn btn-secondary" href="privacy.html">
+              <span data-lang="en">Read Privacy Policy</span>
+              <span data-lang="ar">قراءة سياسة الخصوصية</span>
+            </a>
+            <a class="btn btn-secondary" href="support.html">
+              <span data-lang="en">FAQ &amp; Support</span>
+              <span data-lang="ar">الأسئلة الشائعة والدعم</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-copy">
+        <span data-lang="en">© 2026 Phone Number Locator (com.romanewapps.locatephonenumber2023)</span>
+        <span data-lang="ar">© 2026 تطبيق معرفة موقع رقم الهاتف (com.romanewapps.locatephonenumber2023)</span>
+      </div>
+      <div class="footer-links">
+        <a href="../index.html">
+          <span data-lang="en">All Apps</span>
+          <span data-lang="ar">كل التطبيقات</span>
+        </a>
+        <a href="privacy.html">
+          <span data-lang="en">Privacy Policy</span>
+          <span data-lang="ar">سياسة الخصوصية</span>
+        </a>
+        <a href="terms.html">
+          <span data-lang="en">Terms of Service</span>
+          <span data-lang="ar">شروط الاستخدام</span>
+        </a>
+        <a href="support.html">
+          <span data-lang="en">Support</span>
+          <span data-lang="ar">الدعم</span>
+        </a>
+        <a href="../app-ads.txt">app-ads.txt</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
