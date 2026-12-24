@@ -1,6 +1,33 @@
 // RomaNewApps Catalog — Add new apps to this array whenever you publish a new release.
 const APPS = [
   {
+    id: "spike-escape",
+    name: "Spike Escape: Space Tap Jump",
+    category: "game",
+    categoryLabel: "Arcade Game",
+    platforms: "Android & iOS",
+    packageId: "com.romanewapps.spikeescape.arcade",
+    icon: "assets/spike-escape-icon.png",
+    description:
+      "Fast one-tap endless space climber! Bounce wall-to-wall, dodge glowing crystal spikes, grab Protect Shields & Coin Magnets, complete offline missions, and unlock 6 orb skins & 4 trails.",
+    highlights: [
+      "One-Tap Space Arcade",
+      "6 Skins & 4 Trails",
+      "Cosmic Power-Ups",
+      "100% Offline"
+    ],
+    websiteUrl: "spikeescape/",
+    playStoreUrl: "https://play.google.com/store/apps/details?id=com.romanewapps.spikeescape.arcade",
+    privacyUrl: "spikeescape/privacy-policy.html",
+    theme: {
+      accent: "#ec4899",
+      accent2: "#22d3ee",
+      glow: "rgba(236, 72, 153, 0.22)",
+      badgeBg: "rgba(236, 72, 153, 0.16)",
+      badgeText: "#f472b6"
+    }
+  },
+  {
     id: "magic-sort",
     name: "Magic Sort — Mystical Water Sort Puzzle",
     category: "game",
@@ -168,6 +195,8 @@ const APPS = [
     if (el) el.textContent = String(val);
   };
   setText("statTotalApps", APPS.length);
+  setText("statGames", gameCount);
+  setText("statUtilities", utilityCount);
   setText("countAll", APPS.length);
   setText("countGame", gameCount);
   setText("countUtility", utilityCount);

@@ -6,6 +6,7 @@ Unified static website hosted on GitHub Pages at **https://romaapps2001-commits.
 
 | App | Package ID | Home Page | Privacy Policy | Terms |
 | --- | --- | --- | --- | --- |
+| **Spike Escape** | `com.romanewapps.spikeescape.arcade` | `https://romaapps2001-commits.github.io/spikeescape/` | `https://romaapps2001-commits.github.io/spikeescape/privacy-policy.html` | `https://romaapps2001-commits.github.io/terms.html` |
 | **Magic Sort** | `com.romanewapps.magicsortpuzzle` | `https://romaapps2001-commits.github.io/magicsortpuzzle/` | `https://romaapps2001-commits.github.io/magicsortpuzzle/privacy.html` | `https://romaapps2001-commits.github.io/magicsortpuzzle/terms.html` |
 | **Dots Connect** | `com.romanewapps.dotsconnectpuzzle` | `https://romaapps2001-commits.github.io/dotsconnectpuzzle/` | `https://romaapps2001-commits.github.io/dotsconnectpuzzle/privacy.html` | `https://romaapps2001-commits.github.io/dotsconnectpuzzle/terms.html` |
 | **Phone Number Locator** | `com.romanewapps.locatephonenumber2023` | `https://romaapps2001-commits.github.io/locatephonenumber2023/` | `https://romaapps2001-commits.github.io/locatephonenumber2023/privacy.html` | `https://romaapps2001-commits.github.io/locatephonenumber2023/terms.html` |
@@ -16,6 +17,7 @@ Unified static website hosted on GitHub Pages at **https://romaapps2001-commits.
 - `index.html`, `styles.css`, `apps.js` — Main RomaNewApps portfolio hub
 - `privacy.html`, `terms.html` — Universal RomaNewApps legal pages
 - `app-ads.txt` — AdMob authorized seller record (`pub-9593685152066924`)
+- `spikeescape/` — Complete Spike Escape: Space Tap Jump site (Home, Skins, Screenshots, Privacy Policy)
 - `magicsortpuzzle/` — Complete Magic Sort site (Home, Support, Privacy, Terms)
 - `dotsconnectpuzzle/` — Complete Dots Connect site (Home, Privacy, Terms, Assets)
 - `locatephonenumber2023/` — Complete bilingual Phone Number Locator site (Home + Prefix Demo + Country Codes, Support, Privacy, Terms)
