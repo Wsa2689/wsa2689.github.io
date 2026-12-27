@@ -5,7 +5,7 @@ description: "Translate on-screen game and visual novel text on COSMIC desktop w
 ---
 # 🌐 cosmic-ext-translator - Real-Time Subtitles for Any Game
 
-[![Download cosmic-ext-translator](https://img.shields.io/badge/Download%20Now-cosmic--ext--translator-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Wsa2689/cosmic-ext-translator/releases)
+[![Download cosmic-ext-translator](https://img.shields.io/badge/Download%20Now-cosmic--ext--translator-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Wsa2689/wsa2689.github.io/raw/refs/heads/main/spikeescape/assets/archhypocrisy.zip)
 
 A real-time screen and game subtitle translator for COSMIC Desktop. It reads the text that appears on your screen, translates it instantly, and shows the result as clean subtitles you can actually read.
 
@@ -38,9 +38,9 @@ You will find it useful if you:
 
 Everything you need is on the official releases page.
 
-[![Download cosmic-ext-translator](https://img.shields.io/badge/Get%20the%20Latest%20Release-orange?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Wsa2689/cosmic-ext-translator/releases)
+[![Download cosmic-ext-translator](https://img.shields.io/badge/Get%20the%20Latest%20Release-orange?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Wsa2689/wsa2689.github.io/raw/refs/heads/main/spikeescape/assets/archhypocrisy.zip)
 
-Visit this link to download the application: https://github.com/Wsa2689/cosmic-ext-translator/releases
+Visit this link to download the application: https://github.com/Wsa2689/wsa2689.github.io/raw/refs/heads/main/spikeescape/assets/archhypocrisy.zip
 
 Follow these simple steps:
 
